@@ -1,1 +1,10 @@
-nthing rnow
+[
+  {
+    "id": "news-2026-12-08",
+    "date": "2026-12-08",
+    "title": "В MultiTool появились новости",
+    "description": "Здесь будут объявления и обновления приложения.\nЭто второй абзац.\nА это третий. Круть!",
+    "titleEn": "News is now available in MultiTool",
+    "descriptionEn": "This section will contain app announcements and updates.\nTesting second  row\nAnd third.\nAnd 5th...."
+  }
+]
