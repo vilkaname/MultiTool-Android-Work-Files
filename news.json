@@ -1,10 +1,10 @@
 [
   {
-    "id": "news-2026-12-08",
-    "date": "2026-12-08",
+    "id": "news-2026-12-09",
+    "date": "2026-12-09",
     "title": "В MultiTool появились новости",
-    "description": "Здесь будут объявления и обновления приложения.\nЭто второй абзац.\nА это третий. Круть!",
+    "description": "Здесь будут объявления и обновления приложения.\n\nТакже, загляните в Настройки, раздел О приложении - там появилась проверка обновлений.",
     "titleEn": "News is now available in MultiTool",
-    "descriptionEn": "This section will contain app announcements and updates.\nTesting second  row\nAnd third.\nAnd 5th...."
+    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About the application - there appeared checking for updates."
   }
 ]
