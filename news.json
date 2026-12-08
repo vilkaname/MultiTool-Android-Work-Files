@@ -8,3 +8,13 @@
     "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About the application - there appeared checking for updates."
   }
 ]
+[
+  {
+    "id": "news-for-test-1990-12-31",
+    "date": "1990-12-31",
+    "title": "Тестовая новость",
+    "description": "Тест проверки новостей",
+    "titleEn": "Testing new",
+    "descriptionEn": "Test news check"
+  }
+]
