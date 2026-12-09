@@ -1,20 +1,21 @@
 [
   {
-    "id": "news-2026-12-09",
-    "date": "2026-12-09",
-    "title": "В MultiTool появились новости",
-    "description": "Здесь будут объявления и обновления приложения.\n\nТакже, загляните в Настройки, раздел О приложении - там появилась проверка обновлений.",
-    "titleEn": "News is now available in MultiTool",
-    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About the application - there appeared checking for updates."
-  }
-]
-[
-  {
     "id": "news-2026-12-10",
     "date": "2026-12-10",
     "title": "Обновление 50008",
     "description": "Добавлено два новых инструмента:\n- Удаление приложений\n- Сохранение иконок\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
     "titleEn": "Update 50008",
     "descriptionEn": "Two new tools have been added:\n- Uninstall apps\n- Save app icons\n\nYou can update the app via Settings -> About -> Open"
+  }
+]
+
+[
+  {
+    "id": "news-2026-12-09",
+    "date": "2026-12-09",
+    "title": "В MultiTool появились новости",
+    "description": "Здесь будут объявления и обновления приложения.\n\nТакже, загляните в Настройки, раздел О приложении - там появилась проверка обновлений.",
+    "titleEn": "News is now available in MultiTool",
+    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About the application - there appeared checking for updates."
   }
 ]
