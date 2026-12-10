@@ -6,10 +6,7 @@
     "description": "Добавлено два новых инструмента:\n- Удаление приложений\n- Сохранение иконок\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
     "titleEn": "Update 50008",
     "descriptionEn": "Two new tools have been added:\n- Uninstall apps\n- Save app icons\n\nYou can update the app via Settings -> About -> Open"
-  }
-]
-
-[
+  },
   {
     "id": "news-2026-12-09",
     "date": "2026-12-09",
