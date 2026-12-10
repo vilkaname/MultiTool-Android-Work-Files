@@ -1,5 +1,13 @@
 [
   {
+    "id": "news-2026-12-11",
+    "date": "2026-12-11",
+    "title": "Информация и обновление 50009",
+    "description": "У меня появилось новое приложение для загрузки видео с YouTube. Вы можете скачать его открыв Настройки -> Другие приложения -> Загрузчик YouTube\n\nЧто нового в версии 50009:\n- Четыре в ряд\n- Судоку\n- Ссылка на загрузчик YouTube в настройках\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть\n\nВажно: приложение больше не будет выходить на Яндекс и Google диск, используйте источник в Telegram.",
+    "titleEn": "Information and update 50009",
+    "descriptionEn": "I have a new app for downloading videos from YouTube. You can download it by opening Settings -> Other apps -> YouTube Downloader\n\nWhat's new in version 50009:\n- Connect Four\n- Sudoku\n- Link to YouTube Downloader in settings\n\nYou can update the app by tapping Settings -> About -> Open\n\nImportant: the app will no longer be released on Yandex and Google Drive, use the Telegram source."
+  },
+  {
     "id": "news-2026-12-10",
     "date": "2026-12-10",
     "title": "Обновление 50008",
@@ -13,6 +21,6 @@
     "title": "В MultiTool появились новости",
     "description": "Здесь будут объявления и обновления приложения.\n\nТакже, загляните в Настройки, раздел О приложении - там появилась проверка обновлений.",
     "titleEn": "News is now available in MultiTool",
-    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About the application - there appeared checking for updates."
+    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About - there is now checking for updates."
   }
 ]
