@@ -1,11 +1,23 @@
 [
   {
+    "id": "spanish-language",
+    "date": "2026-12-13",
+    "title": "MultiTool теперь на испанском",
+    "description": "В настройках MultiTool теперь можно выбрать испанский язык. Меню, инструменты и игры доступны на испанском. Новости с испанским переводом тоже будут отображаться на этом языке.",
+    "titleEn": "MultiTool is now available in Spanish",
+    "descriptionEn": "You can now select Spanish in MultiTool’s settings. Menus, tools, and games are available in Spanish. News with a Spanish translation will also appear in Spanish.",
+    "titleEs": "MultiTool ya está disponible en español",
+    "descriptionEs": "Ya puedes elegir español en los ajustes de MultiTool. Los menús, las herramientas y los juegos están disponibles en español. Las noticias que tengan traducción también se mostrarán en español."
+  },
+  {
     "id": "news-2026-12-12",
     "date": "2026-12-12",
     "title": "Обновление 50010",
     "description": "Что нового:\n- Два имитатора\n- Выборочный импорт и экспорт данных приложения\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
     "titleEn": "Update 50010",
-    "descriptionEn": "What's new:\n- Two simulators\n- Selective import and export of app data\n\nYou can update the app by tapping Settings -> About -> Open"
+    "descriptionEn": "What's new:\n- Two simulators\n- Selective import and export of app data\n\nYou can update the app by tapping Settings -> About -> Open",
+    "titleEs": "Actualización 50010",
+    "descriptionEs": "Novedades:\n- Dos simuladores\n- Importación y exportación selectiva de datos de la aplicación\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
   },
   {
     "id": "news-2026-12-11",
@@ -13,7 +25,9 @@
     "title": "Информация и обновление 50009",
     "description": "У меня появилось новое приложение для загрузки видео с YouTube. Вы можете скачать его открыв Настройки -> Другие приложения -> Загрузчик YouTube\n\nЧто нового в версии 50009:\n- Четыре в ряд\n- Судоку\n- Ссылка на загрузчик YouTube в настройках\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть\n\nВажно: приложение больше не будет выходить на Яндекс и Google диск, используйте источник в Telegram.",
     "titleEn": "Information and update 50009",
-    "descriptionEn": "I have a new app for downloading videos from YouTube. You can download it by opening Settings -> Other apps -> YouTube Downloader\n\nWhat's new in version 50009:\n- Connect Four\n- Sudoku\n- Link to YouTube Downloader in settings\n\nYou can update the app by tapping Settings -> About -> Open\n\nImportant: the app will no longer be released on Yandex and Google Drive, use the Telegram source."
+    "descriptionEn": "I have a new app for downloading videos from YouTube. You can download it by opening Settings -> Other apps -> YouTube Downloader\n\nWhat's new in version 50009:\n- Connect Four\n- Sudoku\n- Link to YouTube Downloader in settings\n\nYou can update the app by tapping Settings -> About -> Open\n\nImportant: the app will no longer be released on Yandex and Google Drive, use the Telegram source.",
+    "titleEs": "Información y actualización 50009",
+    "descriptionEs": "Tengo una nueva aplicación para descargar videos de YouTube. Puedes descargarla abriendo Ajustes -> Otras aplicaciones -> Descargador de YouTube\n\nNovedades de la versión 50009:\n- Cuatro en línea\n- Sudoku\n- Enlace al Descargador de YouTube en los ajustes\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir\n\nImportante: la aplicación ya no se publicará en Yandex y Google Drive, usa la fuente de Telegram."
   },
   {
     "id": "news-2026-12-10",
@@ -21,14 +35,8 @@
     "title": "Обновление 50008",
     "description": "Добавлено два новых инструмента:\n- Удаление приложений\n- Сохранение иконок\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
     "titleEn": "Update 50008",
-    "descriptionEn": "Two new tools have been added:\n- Uninstall apps\n- Save app icons\n\nYou can update the app via Settings -> About -> Open"
-  },
-  {
-    "id": "news-2026-12-09",
-    "date": "2026-12-09",
-    "title": "В MultiTool появились новости",
-    "description": "Здесь будут объявления и обновления приложения.\n\nТакже, загляните в Настройки, раздел О приложении - там появилась проверка обновлений.",
-    "titleEn": "News is now available in MultiTool",
-    "descriptionEn": "This section will contain app announcements and updates.\n\nAlso, look in the Settings, section About - there is now checking for updates."
+    "descriptionEn": "Two new tools have been added:\n- Uninstall apps\n- Save app icons\n\nYou can update the app via Settings -> About -> Open",
+    "titleEs": "Actualización 50008",
+    "descriptionEs": "Se han añadido dos nuevas herramientas:\n- Desinstalar aplicaciones\n- Guardar iconos\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
   }
 ]
