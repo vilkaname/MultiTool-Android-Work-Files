@@ -1,5 +1,13 @@
 [
   {
+    "id": "news-2026-12-12",
+    "date": "2026-12-12",
+    "title": "Обновление 50010",
+    "description": "Что нового:\n- Два имитатора\n- Выборочный импорт и экспорт данных приложения\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
+    "titleEn": "Update 50010",
+    "descriptionEn": "What's new:\n- Two simulators\n- Selective import and export of app data\n\nYou can update the app by tapping Settings -> About -> Open"
+  },
+  {
     "id": "news-2026-12-11",
     "date": "2026-12-11",
     "title": "Информация и обновление 50009",
