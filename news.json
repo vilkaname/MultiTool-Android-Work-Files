@@ -1,5 +1,15 @@
 [
   {
+    "id": "version-50012",
+    "date": "2026-12-13",
+    "title": "Обновление 50012",
+    "description": "Что нового:\n- Скачивание новостей\n- Выбор страны в имитаторе банка\n- Системная тема\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
+    "titleEn": "Update 50012",
+    "descriptionEn": "What's new:\n- News downloading\n- Country selection in the bank simulator\n- System theme\n\nYou can update the app by tapping Settings -> About -> Open",
+    "titleEs": "Actualización 50012",
+    "descriptionEs": "Novedades:\n- Descarga de noticias\n- Selección de país en el simulador de banco\n- Tema del sistema\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
+  },
+  {
     "id": "spanish-language",
     "date": "2026-12-13",
     "title": "MultiTool теперь на испанском",
