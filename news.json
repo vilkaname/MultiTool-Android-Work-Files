@@ -1,5 +1,17 @@
 [
   {
+    "id": "uzbek-language-and-sound-meter",
+    "date": "2026-12-13",
+    "title": "Узбекский язык и шумомер в MultiTool",
+    "description": "В настройках теперь можно выбрать узбекский язык. В разделе «Инструменты» появился шумомер, который показывает текущий уровень шума, минимум, среднее и максимум за сеанс.",
+    "titleEn": "Uzbek and a sound level meter in MultiTool",
+    "descriptionEn": "You can now select Uzbek in Settings. A new sound level meter in Tools shows the current, minimum, average, and maximum noise levels for each session.",
+    "titleEs": "MultiTool añade el uzbeko y un medidor de sonido",
+    "descriptionEs": "Ya puedes elegir el uzbeko en Ajustes. En Herramientas hay un nuevo medidor de sonido que muestra el nivel de ruido actual, mínimo, medio y máximo de cada sesión.",
+    "titleUz": "MultiToolda oʻzbek tili va shovqin oʻlchagich",
+    "descriptionUz": "Endi sozlamalarda oʻzbek tilini tanlash mumkin. «Vositalar» boʻlimidagi yangi shovqin oʻlchagich joriy shovqin darajasini hamda oʻlchash davomida qayd etilgan eng past, oʻrtacha va eng yuqori darajalarni koʻrsatadi."
+  },
+  {
     "id": "version-50012",
     "date": "2026-12-13",
     "title": "Обновление 50012",
@@ -7,7 +19,9 @@
     "titleEn": "Update 50012",
     "descriptionEn": "What's new:\n- News downloading\n- Country selection in the bank simulator\n- System theme\n\nYou can update the app by tapping Settings -> About -> Open",
     "titleEs": "Actualización 50012",
-    "descriptionEs": "Novedades:\n- Descarga de noticias\n- Selección de país en el simulador de banco\n- Tema del sistema\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
+    "descriptionEs": "Novedades:\n- Descarga de noticias\n- Selección de país en el simulador de banco\n- Tema del sistema\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir",
+    "titleUz": "Yangilanish 50012",
+    "descriptionUz": "Yangiliklar:\n- Yangiliklarni yuklab olish\n- Bank imitatorida mamlakatni tanlash\n- Tizim mavzusi\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin"
   },
   {
     "id": "spanish-language",
@@ -17,7 +31,9 @@
     "titleEn": "MultiTool is now available in Spanish",
     "descriptionEn": "You can now select Spanish in MultiTool’s settings. Menus, tools, and games are available in Spanish. News with a Spanish translation will also appear in Spanish.",
     "titleEs": "MultiTool ya está disponible en español",
-    "descriptionEs": "Ya puedes elegir español en los ajustes de MultiTool. Los menús, las herramientas y los juegos están disponibles en español. Las noticias que tengan traducción también se mostrarán en español."
+    "descriptionEs": "Ya puedes elegir español en los ajustes de MultiTool. Los menús, las herramientas y los juegos están disponibles en español. Las noticias que tengan traducción también se mostrarán en español.",
+    "titleUz": "MultiTool endi ispan tilida mavjud",
+    "descriptionUz": "Endi MultiTool sozlamalarida ispan tilini tanlash mumkin. Menyular, vositalar va o‘yinlar ispan tilida mavjud. Ispancha tarjimasi bo‘lgan yangiliklar ham shu tilda ko‘rsatiladi."
   },
   {
     "id": "news-2026-12-12",
@@ -27,7 +43,9 @@
     "titleEn": "Update 50010",
     "descriptionEn": "What's new:\n- Two simulators\n- Selective import and export of app data\n\nYou can update the app by tapping Settings -> About -> Open",
     "titleEs": "Actualización 50010",
-    "descriptionEs": "Novedades:\n- Dos simuladores\n- Importación y exportación selectiva de datos de la aplicación\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
+    "descriptionEs": "Novedades:\n- Dos simuladores\n- Importación y exportación selectiva de datos de la aplicación\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir",
+    "titleUz": "Yangilanish 50010",
+    "descriptionUz": "Yangiliklar:\n- Ikkita imitator\n- Ilova maʼlumotlarini tanlab import va eksport qilish\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin"
   },
   {
     "id": "news-2026-12-11",
@@ -37,16 +55,8 @@
     "titleEn": "Information and update 50009",
     "descriptionEn": "I have a new app for downloading videos from YouTube. You can download it by opening Settings -> Other apps -> YouTube Downloader\n\nWhat's new in version 50009:\n- Connect Four\n- Sudoku\n- Link to YouTube Downloader in settings\n\nYou can update the app by tapping Settings -> About -> Open\n\nImportant: the app will no longer be released on Yandex and Google Drive, use the Telegram source.",
     "titleEs": "Información y actualización 50009",
-    "descriptionEs": "Tengo una nueva aplicación para descargar videos de YouTube. Puedes descargarla abriendo Ajustes -> Otras aplicaciones -> Descargador de YouTube\n\nNovedades de la versión 50009:\n- Cuatro en línea\n- Sudoku\n- Enlace al Descargador de YouTube en los ajustes\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir\n\nImportante: la aplicación ya no se publicará en Yandex y Google Drive, usa la fuente de Telegram."
-  },
-  {
-    "id": "news-2026-12-10",
-    "date": "2026-12-10",
-    "title": "Обновление 50008",
-    "description": "Добавлено два новых инструмента:\n- Удаление приложений\n- Сохранение иконок\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
-    "titleEn": "Update 50008",
-    "descriptionEn": "Two new tools have been added:\n- Uninstall apps\n- Save app icons\n\nYou can update the app via Settings -> About -> Open",
-    "titleEs": "Actualización 50008",
-    "descriptionEs": "Se han añadido dos nuevas herramientas:\n- Desinstalar aplicaciones\n- Guardar iconos\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir"
+    "descriptionEs": "Tengo una nueva aplicación para descargar videos de YouTube. Puedes descargarla abriendo Ajustes -> Otras aplicaciones -> Descargador de YouTube\n\nNovedades de la versión 50009:\n- Cuatro en línea\n- Sudoku\n- Enlace al Descargador de YouTube en los ajustes\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir\n\nImportante: la aplicación ya no se publicará en Yandex y Google Drive, usa la fuente de Telegram.",
+    "titleUz": "Maʼlumot va yangilanish 50009",
+    "descriptionUz": "Menda YouTube’dan video yuklab olish uchun yangi ilova paydo bo‘ldi. Uni Sozlamalar -> Boshqa ilovalar -> YouTube yuklab oluvchi bo‘limini ochib yuklab olishingiz mumkin\n\n50009 versiyasidagi yangiliklar:\n- To‘rt qatorda\n- Sudoku\n- Sozlamalarda YouTube yuklab oluvchiga havola\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin\n\nMuhim: ilova endi Yandex va Google diskda chiqarilmaydi, Telegram’dagi manbadan foydalaning."
   }
 ]
