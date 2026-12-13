@@ -1,5 +1,23 @@
 [
   {
+    "id": "multitool-update-50015",
+    "date": "2026-12-14",
+    "title": "Четыре новых шифра и два новых языка",
+    "description": "В разделе «Шифры» появились аффинный шифр, «Зигзаг», квадрат Полибия и шифр Бэкона. Кнопку «Инфо» с описаниями и примерами можно включить в основных настройках. Интерфейс и новости теперь доступны на белорусском и татарском.",
+    "titleEn": "Four new ciphers and two new languages",
+    "descriptionEn": "The Ciphers section now includes Affine, Rail Fence, Polybius Square, and Bacon’s cipher. Enable the Info button in General settings to see descriptions and examples. The interface and news are now available in Belarusian and Tatar.",
+    "titleEs": "Cuatro cifrados y dos idiomas nuevos",
+    "descriptionEs": "La sección Cifrados incluye ahora el cifrado afín, el cifrado de zigzag, el cuadrado de Polibio y el cifrado de Bacon. Activa el botón Info en los ajustes generales para ver descripciones y ejemplos. La interfaz y las noticias ya están disponibles en bielorruso y tártaro.",
+    "titleUz": "Toʻrtta yangi shifr va ikkita yangi til",
+    "descriptionUz": "«Shifrlar» boʻlimiga affin shifri, zigzag shifri, Polibiy kvadrati va Bekon shifri qoʻshildi. Tavsif va misollarni koʻrish uchun umumiy sozlamalarda «Maʼlumot» tugmasini yoqing. Interfeys va yangiliklar endi belarus va tatar tillarida ham mavjud.",
+    "titleKk": "Төрт жаңа шифр және екі жаңа тіл",
+    "descriptionKk": "«Шифрлар» бөліміне аффиндік шифр, ирек шифры, Полибий шаршысы және Бэкон шифры қосылды. Сипаттамалар мен мысалдарды көру үшін негізгі баптауларда «Ақпарат» түймесін қосыңыз. Интерфейс пен жаңалықтар енді беларусь және татар тілдерінде қолжетімді.",
+    "titleBe": "Чатыры новыя шыфры і дзве новыя мовы",
+    "descriptionBe": "У раздзеле «Шыфры» з’явіліся афінны шыфр, «Зігзаг», квадрат Палібія і шыфр Бэкана. Кнопку «Інфа» з апісаннямі і прыкладамі можна ўключыць у асноўных наладах. Інтэрфейс і навіны цяпер даступныя па-беларуску і па-татарску.",
+    "titleTt": "Дүрт яңа шифр һәм ике яңа тел",
+    "descriptionTt": "«Шифрлар» бүлегенә аффин шифры, «Зигзаг», Полибий квадраты һәм Бэкон шифры өстәлде. Тасвирламаларны һәм мисалларны карау өчен гомуми көйләүләрдә «Мәгълүмат» төймәсен кабызыгыз. Интерфейс һәм яңалыклар хәзер беларусча һәм татарча да бар."
+  },
+  {
     "id": "kazakh-language",
     "date": "2026-12-14",
     "title": "MultiTool теперь на казахском",
@@ -13,7 +31,9 @@
     "titleKk": "MultiTool енді қазақ тілінде",
     "descriptionKk": "Енді MultiTool баптауларынан қазақ тілін таңдауға болады. Мәзірлер, құралдар мен ойындар қазақ тілінде қолжетімді.",
     "titleBe": "MultiTool цяпер даступны на казахскай мове",
-    "descriptionBe": "У наладах MultiTool цяпер можна выбраць казахскую мову. Меню, інструменты і гульні даступныя на казахскай."
+    "descriptionBe": "У наладах MultiTool цяпер можна выбраць казахскую мову. Меню, інструменты і гульні даступныя на казахскай.",
+    "titleTt": "MultiTool хәзер казакъ телендә",
+    "descriptionTt": "MultiTool көйләүләрендә хәзер казакъ телен сайларга мөмкин. Менюлар, кораллар һәм уеннар казакъ телендә бар."
   },
   {
     "id": "uzbek-language-and-sound-meter",
@@ -29,7 +49,9 @@
     "titleKk": "MultiTool-та өзбек тілі мен шу өлшегіш",
     "descriptionKk": "Енді баптаулардан өзбек тілін таңдауға болады. «Құралдар» бөлімінде шу өлшегіш пайда болды, ол ағымдағы шу деңгейін, сеанс бойынша ең төмен, орташа және ең жоғары мәндерді көрсетеді.",
     "titleBe": "Узбекская мова і шумамер у MultiTool",
-    "descriptionBe": "У наладах цяпер можна выбраць узбекскую мову. У раздзеле «Інструменты» з'явіўся шумамер, які паказвае бягучы ўзровень шуму, мінімум, сярэдні і максімум за сеанс."
+    "descriptionBe": "У наладах цяпер можна выбраць узбекскую мову. У раздзеле «Інструменты» з'явіўся шумамер, які паказвае бягучы ўзровень шуму, мінімум, сярэдні і максімум за сеанс.",
+    "titleTt": "MultiTool-та үзбәк теле һәм тавыш үлчәгеч",
+    "descriptionTt": "Хәзер көйләүләрдә үзбәк телен сайларга мөмкин. «Кораллар» бүлегендә тавыш үлчәгеч пәйда булды, ул агымдагы тавыш дәрәҗәсен, сеанс буенча иң түбән, уртача һәм иң югары кыйммәтләрне күрсәтә."
   },
   {
     "id": "version-50012",
@@ -45,7 +67,9 @@
     "titleKk": "50012 жаңартуы",
     "descriptionKk": "Жаңалықтар:\n- Жаңалықтарды жүктеп алу\n- Банк имитаторында елді таңдау\n- Жүйелік тақырып\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады",
     "titleBe": "Абнаўленне 50012",
-    "descriptionBe": "Што новага:\n- Спампоўванне навін\n- Выбар краіны ў імітатары банка\n- Сістэмная тэма\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць"
+    "descriptionBe": "Што новага:\n- Спампоўванне навін\n- Выбар краіны ў імітатары банка\n- Сістэмная тэма\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць",
+    "titleTt": "50012 яңартуы",
+    "descriptionTt": "Яңалыклар:\n- Яңалыкларны йөкләп алу\n- Банк имитаторында илне сайлау\n- Система темасы\n\nКушымтаны Көйләүләр -> Кушымта турында -> Ачу төймәсенә басып яңарта аласыз."
   },
   {
     "id": "spanish-language",
@@ -61,22 +85,8 @@
     "titleKk": "MultiTool енді испан тілінде қолжетімді",
     "descriptionKk": "Енді MultiTool баптауларында испан тілін таңдауға болады. Мәзірлер, құралдар мен ойындар испан тілінде қолжетімді. Испанша аудармасы бар жаңалықтар да осы тілде көрсетіледі.",
     "titleBe": "MultiTool цяпер даступны на іспанскай мове",
-    "descriptionBe": "У наладах MultiTool цяпер можна выбраць іспанскую мову. Меню, інструменты і гульні даступныя на іспанскай. Навіны з іспанскім перакладам таксама будуць адлюстроўвацца на гэтай мове."
-  },
-  {
-    "id": "news-2026-12-12",
-    "date": "2026-12-12",
-    "title": "Обновление 50010",
-    "description": "Что нового:\n- Два имитатора\n- Выборочный импорт и экспорт данных приложения\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
-    "titleEn": "Update 50010",
-    "descriptionEn": "What's new:\n- Two simulators\n- Selective import and export of app data\n\nYou can update the app by tapping Settings -> About -> Open",
-    "titleEs": "Actualización 50010",
-    "descriptionEs": "Novedades:\n- Dos simuladores\n- Importación y exportación selectiva de datos de la aplicación\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir",
-    "titleUz": "Yangilanish 50010",
-    "descriptionUz": "Yangiliklar:\n- Ikkita imitator\n- Ilova maʼlumotlarini tanlab import va eksport qilish\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin",
-    "titleKk": "50010 жаңартуы",
-    "descriptionKk": "Жаңалықтар:\n- Екі имитатор\n- Қолданба деректерін таңдап импорттау және экспорттау\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады",
-    "titleBe": "Абнаўленне 50010",
-    "descriptionBe": "Што новага:\n- Два імітатары\n- Выбарачны імпарт і экспарт даных праграмы\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць"
+    "descriptionBe": "У наладах MultiTool цяпер можна выбраць іспанскую мову. Меню, інструменты і гульні даступныя на іспанскай. Навіны з іспанскім перакладам таксама будуць адлюстроўвацца на гэтай мове.",
+    "titleTt": "MultiTool хәзер испан телендә дә бар",
+    "descriptionTt": "MultiTool көйләүләрендә хәзер испан телен сайларга мөмкин. Менюлар, кораллар һәм уеннар испан телендә бар. Испан теленә тәрҗемә ителгән яңалыклар да бу телдә күрсәтеләчәк."
   }
 ]
