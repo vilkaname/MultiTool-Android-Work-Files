@@ -11,7 +11,9 @@
     "titleUz": "MultiTool endi qozoq tilida",
     "descriptionUz": "Endi MultiTool sozlamalarida qozoq tilini tanlash mumkin. Menyular, vositalar va oʻyinlar qozoq tilida mavjud.",
     "titleKk": "MultiTool енді қазақ тілінде",
-    "descriptionKk": "Енді MultiTool баптауларынан қазақ тілін таңдауға болады. Мәзірлер, құралдар мен ойындар қазақ тілінде қолжетімді."
+    "descriptionKk": "Енді MultiTool баптауларынан қазақ тілін таңдауға болады. Мәзірлер, құралдар мен ойындар қазақ тілінде қолжетімді.",
+    "titleBe": "MultiTool цяпер даступны на казахскай мове",
+    "descriptionBe": "У наладах MultiTool цяпер можна выбраць казахскую мову. Меню, інструменты і гульні даступныя на казахскай."
   },
   {
     "id": "uzbek-language-and-sound-meter",
@@ -25,7 +27,9 @@
     "titleUz": "MultiToolda oʻzbek tili va shovqin oʻlchagich",
     "descriptionUz": "Endi sozlamalarda oʻzbek tilini tanlash mumkin. «Vositalar» boʻlimidagi yangi shovqin oʻlchagich joriy shovqin darajasini hamda oʻlchash davomida qayd etilgan eng past, oʻrtacha va eng yuqori darajalarni koʻrsatadi.",
     "titleKk": "MultiTool-та өзбек тілі мен шу өлшегіш",
-    "descriptionKk": "Енді баптаулардан өзбек тілін таңдауға болады. «Құралдар» бөлімінде шу өлшегіш пайда болды, ол ағымдағы шу деңгейін, сеанс бойынша ең төмен, орташа және ең жоғары мәндерді көрсетеді."
+    "descriptionKk": "Енді баптаулардан өзбек тілін таңдауға болады. «Құралдар» бөлімінде шу өлшегіш пайда болды, ол ағымдағы шу деңгейін, сеанс бойынша ең төмен, орташа және ең жоғары мәндерді көрсетеді.",
+    "titleBe": "Узбекская мова і шумамер у MultiTool",
+    "descriptionBe": "У наладах цяпер можна выбраць узбекскую мову. У раздзеле «Інструменты» з'явіўся шумамер, які паказвае бягучы ўзровень шуму, мінімум, сярэдні і максімум за сеанс."
   },
   {
     "id": "version-50012",
@@ -39,7 +43,9 @@
     "titleUz": "Yangilanish 50012",
     "descriptionUz": "Yangiliklar:\n- Yangiliklarni yuklab olish\n- Bank imitatorida mamlakatni tanlash\n- Tizim mavzusi\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin",
     "titleKk": "50012 жаңартуы",
-    "descriptionKk": "Жаңалықтар:\n- Жаңалықтарды жүктеп алу\n- Банк имитаторында елді таңдау\n- Жүйелік тақырып\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады"
+    "descriptionKk": "Жаңалықтар:\n- Жаңалықтарды жүктеп алу\n- Банк имитаторында елді таңдау\n- Жүйелік тақырып\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады",
+    "titleBe": "Абнаўленне 50012",
+    "descriptionBe": "Што новага:\n- Спампоўванне навін\n- Выбар краіны ў імітатары банка\n- Сістэмная тэма\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць"
   },
   {
     "id": "spanish-language",
@@ -53,7 +59,9 @@
     "titleUz": "MultiTool endi ispan tilida mavjud",
     "descriptionUz": "Endi MultiTool sozlamalarida ispan tilini tanlash mumkin. Menyular, vositalar va o‘yinlar ispan tilida mavjud. Ispancha tarjimasi bo‘lgan yangiliklar ham shu tilda ko‘rsatiladi.",
     "titleKk": "MultiTool енді испан тілінде қолжетімді",
-    "descriptionKk": "Енді MultiTool баптауларында испан тілін таңдауға болады. Мәзірлер, құралдар мен ойындар испан тілінде қолжетімді. Испанша аудармасы бар жаңалықтар да осы тілде көрсетіледі."
+    "descriptionKk": "Енді MultiTool баптауларында испан тілін таңдауға болады. Мәзірлер, құралдар мен ойындар испан тілінде қолжетімді. Испанша аудармасы бар жаңалықтар да осы тілде көрсетіледі.",
+    "titleBe": "MultiTool цяпер даступны на іспанскай мове",
+    "descriptionBe": "У наладах MultiTool цяпер можна выбраць іспанскую мову. Меню, інструменты і гульні даступныя на іспанскай. Навіны з іспанскім перакладам таксама будуць адлюстроўвацца на гэтай мове."
   },
   {
     "id": "news-2026-12-12",
@@ -67,6 +75,8 @@
     "titleUz": "Yangilanish 50010",
     "descriptionUz": "Yangiliklar:\n- Ikkita imitator\n- Ilova maʼlumotlarini tanlab import va eksport qilish\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin",
     "titleKk": "50010 жаңартуы",
-    "descriptionKk": "Жаңалықтар:\n- Екі имитатор\n- Қолданба деректерін таңдап импорттау және экспорттау\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады"
+    "descriptionKk": "Жаңалықтар:\n- Екі имитатор\n- Қолданба деректерін таңдап импорттау және экспорттау\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады",
+    "titleBe": "Абнаўленне 50010",
+    "descriptionBe": "Што новага:\n- Два імітатары\n- Выбарачны імпарт і экспарт даных праграмы\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць"
   }
 ]
