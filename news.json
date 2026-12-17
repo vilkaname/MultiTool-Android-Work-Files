@@ -1,5 +1,23 @@
 [
   {
+    "id": "vkn-store",
+    "date": "2026-12-17",
+    "title": "Новое приложение",
+    "description": "У меня появился свой магазин приложений - VKN Store.\nЧерез него вы можете обновлять мои (и не только) приложения.\nЕго поддержка добавлена в последней версии MultiTool 19.12.26 (50016)\n\nСкачать его можно через Настройки -> Другие приложения -> VKN Store",
+    "titleEn": "New app",
+    "descriptionEn": "I now have my own app store — VKN Store.\nYou can use it to update my apps (and others).\nSupport for it has been added in the latest MultiTool version 19.12.26 (50016)\n\nYou can download it via Settings -> Other apps -> VKN Store",
+    "titleEs": "Nueva aplicación",
+    "descriptionEs": "Ya tengo mi propia tienda de aplicaciones: VKN Store.\nPuedes usarla para actualizar mis aplicaciones (y otras).\nSu compatibilidad se ha añadido en la última versión de MultiTool 19.12.26 (50016)\n\nPuedes descargarla en Ajustes -> Otras aplicaciones -> VKN Store",
+    "titleUz": "Yangi ilova",
+    "descriptionUz": "Menda endi o‘z ilovalar do‘konim bor — VKN Store.\nU orqali mening (va boshqa) ilovalarimni yangilashingiz mumkin.\nUning qo‘llab-quvvatlanishi MultiTool’ning so‘nggi 19.12.26 (50016) versiyasida qo‘shildi\n\nUni Sozlamalar -> Boshqa ilovalar -> VKN Store orqali yuklab olishingiz mumkin",
+    "titleKk": "Жаңа қолданба",
+    "descriptionKk": "Менде енді өз қолданбалар дүкенім бар — VKN Store.\nОл арқылы менің (және басқа) қолданбаларымды жаңартуға болады.\nОны қолдау MultiTool-тің соңғы 19.12.26 (50016) нұсқасында қосылды\n\nОны Баптаулар -> Басқа қолданбалар -> VKN Store арқылы жүктеп алуға болады",
+    "titleBe": "Новая праграма",
+    "descriptionBe": "У мяне з'явілася ўласная крама праграм — VKN Store.\nПраз яе можна абнаўляць мае (і не толькі) праграмы.\nЯе падтрымка дададзена ў апошняй версіі MultiTool 19.12.26 (50016)\n\nСпампаваць яе можна праз Налады -> Іншыя праграмы -> VKN Store",
+    "titleTt": "Яңа кушымта",
+    "descriptionTt": "Миндә үземнең кушымталар кибетем бар — VKN Store.\nАның аша минем (һәм башка) кушымталарны яңарта аласыз.\nАның ярдәме MultiTool'ның соңгы 19.12.26 (50016) версиясенә өстәлде\n\nАны Көйләүләр -> Башка кушымталар -> VKN Store аша йөкләп ала аласыз"
+  },
+  {
     "id": "multitool-update-50015",
     "date": "2026-12-14",
     "title": "Четыре новых шифра и два новых языка",
@@ -52,41 +70,5 @@
     "descriptionBe": "У наладах цяпер можна выбраць узбекскую мову. У раздзеле «Інструменты» з'явіўся шумамер, які паказвае бягучы ўзровень шуму, мінімум, сярэдні і максімум за сеанс.",
     "titleTt": "MultiTool-та үзбәк теле һәм тавыш үлчәгеч",
     "descriptionTt": "Хәзер көйләүләрдә үзбәк телен сайларга мөмкин. «Кораллар» бүлегендә тавыш үлчәгеч пәйда булды, ул агымдагы тавыш дәрәҗәсен, сеанс буенча иң түбән, уртача һәм иң югары кыйммәтләрне күрсәтә."
-  },
-  {
-    "id": "version-50012",
-    "date": "2026-12-13",
-    "title": "Обновление 50012",
-    "description": "Что нового:\n- Скачивание новостей\n- Выбор страны в имитаторе банка\n- Системная тема\n\nВы можете обновить приложение нажав Настройки -> О приложении -> Открыть",
-    "titleEn": "Update 50012",
-    "descriptionEn": "What's new:\n- News downloading\n- Country selection in the bank simulator\n- System theme\n\nYou can update the app by tapping Settings -> About -> Open",
-    "titleEs": "Actualización 50012",
-    "descriptionEs": "Novedades:\n- Descarga de noticias\n- Selección de país en el simulador de banco\n- Tema del sistema\n\nPuedes actualizar la aplicación tocando Ajustes -> Acerca de -> Abrir",
-    "titleUz": "Yangilanish 50012",
-    "descriptionUz": "Yangiliklar:\n- Yangiliklarni yuklab olish\n- Bank imitatorida mamlakatni tanlash\n- Tizim mavzusi\n\nIlovani Sozlamalar -> Ilova haqida -> Ochish tugmasini bosib yangilashingiz mumkin",
-    "titleKk": "50012 жаңартуы",
-    "descriptionKk": "Жаңалықтар:\n- Жаңалықтарды жүктеп алу\n- Банк имитаторында елді таңдау\n- Жүйелік тақырып\n\nҚолданбаны Баптаулар -> Қолданба туралы -> Ашу түймесін басу арқылы жаңартуға болады",
-    "titleBe": "Абнаўленне 50012",
-    "descriptionBe": "Што новага:\n- Спампоўванне навін\n- Выбар краіны ў імітатары банка\n- Сістэмная тэма\n\nВы можаце абнавіць праграму, націснуўшы Налады -> Пра праграму -> Адкрыць",
-    "titleTt": "50012 яңартуы",
-    "descriptionTt": "Яңалыклар:\n- Яңалыкларны йөкләп алу\n- Банк имитаторында илне сайлау\n- Система темасы\n\nКушымтаны Көйләүләр -> Кушымта турында -> Ачу төймәсенә басып яңарта аласыз."
-  },
-  {
-    "id": "spanish-language",
-    "date": "2026-12-13",
-    "title": "MultiTool теперь на испанском",
-    "description": "В настройках MultiTool теперь можно выбрать испанский язык. Меню, инструменты и игры доступны на испанском. Новости с испанским переводом тоже будут отображаться на этом языке.",
-    "titleEn": "MultiTool is now available in Spanish",
-    "descriptionEn": "You can now select Spanish in MultiTool’s settings. Menus, tools, and games are available in Spanish. News with a Spanish translation will also appear in Spanish.",
-    "titleEs": "MultiTool ya está disponible en español",
-    "descriptionEs": "Ya puedes elegir español en los ajustes de MultiTool. Los menús, las herramientas y los juegos están disponibles en español. Las noticias que tengan traducción también se mostrarán en español.",
-    "titleUz": "MultiTool endi ispan tilida mavjud",
-    "descriptionUz": "Endi MultiTool sozlamalarida ispan tilini tanlash mumkin. Menyular, vositalar va o‘yinlar ispan tilida mavjud. Ispancha tarjimasi bo‘lgan yangiliklar ham shu tilda ko‘rsatiladi.",
-    "titleKk": "MultiTool енді испан тілінде қолжетімді",
-    "descriptionKk": "Енді MultiTool баптауларында испан тілін таңдауға болады. Мәзірлер, құралдар мен ойындар испан тілінде қолжетімді. Испанша аудармасы бар жаңалықтар да осы тілде көрсетіледі.",
-    "titleBe": "MultiTool цяпер даступны на іспанскай мове",
-    "descriptionBe": "У наладах MultiTool цяпер можна выбраць іспанскую мову. Меню, інструменты і гульні даступныя на іспанскай. Навіны з іспанскім перакладам таксама будуць адлюстроўвацца на гэтай мове.",
-    "titleTt": "MultiTool хәзер испан телендә дә бар",
-    "descriptionTt": "MultiTool көйләүләрендә хәзер испан телен сайларга мөмкин. Менюлар, кораллар һәм уеннар испан телендә бар. Испан теленә тәрҗемә ителгән яңалыклар да бу телдә күрсәтеләчәк."
   }
 ]
